@@ -1,0 +1,25 @@
+{
+  "model": "graphsage",
+  "cv": "RepeatedStratifiedKFold",
+  "n_splits": 10,
+  "n_repeats": 5,
+  "seed": 67,
+  "num_runs": 50,
+  "mean_test_auc": 0.7382786377708979,
+  "std_test_auc": 0.077222603324445,
+  "mean_test_acc": 0.6605405405405405,
+  "std_test_acc": 0.07290657392632592,
+  "mean_test_f1": 0.6362625589145287,
+  "std_test_f1": 0.08135329587492629,
+  "hyperparams": {
+    "graph": "kNN k=10 cosine log1p symmetrized",
+    "embed_dim": 64,
+    "num_layers": 2,
+    "lr": 0.001,
+    "num_epochs": 300,
+    "eval_every": 10,
+    "patience": 10,
+    "inner_val_fraction": 0.15,
+    "inner_split_seed": 67
+  }
+}

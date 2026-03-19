@@ -1,0 +1,20 @@
+{
+  "model": "graphsage",
+  "best_epoch": 30,
+  "best_val_auc": 0.7307692307692308,
+  "train_auc": 0.9978211870773854,
+  "train_acc": 0.9134199134199135,
+  "train_f1": 0.9,
+  "val_auc": 0.7307692307692308,
+  "test_auc": 0.7333333333333333,
+  "test_acc": 0.684931506849315,
+  "test_f1": 0.5490196078431373,
+  "hyperparams": {
+    "embed_dim": 64,
+    "num_layers": 2,
+    "lr": 0.001,
+    "num_epochs": 300,
+    "eval_every": 10,
+    "patience": 10
+  }
+}

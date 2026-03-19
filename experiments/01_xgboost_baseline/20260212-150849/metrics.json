@@ -1,0 +1,8 @@
+{
+  "model": "xgboost",
+  "seed": 22,
+  "best_n_estimators": 212,
+  "test_acc": 0.6301369863013698,
+  "test_f1": 0.509090909090909,
+  "test_auc": 0.667420814479638
+}

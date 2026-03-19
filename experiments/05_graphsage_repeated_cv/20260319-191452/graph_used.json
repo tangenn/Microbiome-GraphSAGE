@@ -1,0 +1,8 @@
+{
+  "adj_path": "/Users/tan/Documents/GitHub/microbiome-gnn-disease/data/graphs/GDMicro_T2D_adj_knn10_cosine_log1p.csv",
+  "cv": "RepeatedStratifiedKFold",
+  "n_splits": 10,
+  "n_repeats": 5,
+  "seed": 67,
+  "note": "Global graph precomputed, train graph induced from train fold only. Inner val split made from train fold for early stopping."
+}

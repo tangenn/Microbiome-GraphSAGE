@@ -1,0 +1,30 @@
+name: microbiome-gnn-disease
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.11
+
+  # Core
+  - numpy
+  - pandas
+  - scipy
+
+  # ML
+  - scikit-learn
+  - xgboost
+  - llvm-openmp
+  - joblib
+
+  # DL (Apple Silicon / CPU)
+  - pytorch
+  - torchvision
+
+  # Graph + utils
+  - networkx
+  - tqdm
+
+  # Notebook
+  - matplotlib
+  - jupyter
+  - ipykernel

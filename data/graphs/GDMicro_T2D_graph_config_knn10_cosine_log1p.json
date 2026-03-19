@@ -1,0 +1,24 @@
+{
+  "config": {
+    "dataset": "GDMicro_T2D",
+    "k": 10,
+    "metric": "cosine",
+    "transform": "log1p",
+    "symmetrize": true,
+    "save_distance": true
+  },
+  "stats": {
+    "n_samples": 363,
+    "n_features": 932,
+    "metric": "cosine",
+    "transform": "log1p",
+    "k": 10,
+    "symmetrize": true,
+    "edges_directed": 5852,
+    "degree_min": 10,
+    "degree_mean": 16.12121212121212,
+    "degree_max": 79,
+    "isolated_nodes": 0,
+    "features_path": "/Users/tan/Documents/GitHub/microbiome-gnn-disease/external/boosting-graphsage/data/2_OTU/GDMicro_T2D_features.csv"
+  }
+}

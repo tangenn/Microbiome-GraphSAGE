@@ -1,0 +1,5 @@
+{
+  "adj_path": "/Users/tan/Documents/GitHub/microbiome-gnn-disease/data/graphs/GDMicro_T2D_adj_knn10_cosine_log1p.csv",
+  "train_graph_induced": true,
+  "note": "Train graph is induced subgraph of train nodes. Val/test inferred via subgraph neighbors from train."
+}
